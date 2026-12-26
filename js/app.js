@@ -1,7 +1,7 @@
 /* Shop Race: start page, streets, upgrades, results, daily gift, notebook, trophies. The race itself is in game.js. */
 (function () {
   'use strict';
-  var VER = 'V02', LV = window.Levels, S = window.Save, A = window.SMAudio, app = $('#app'), main = $('#main'), ov = $('#ov'), page = '', busy = false, C = S.c, tag = function (t) { return Game.tag(t); };
+  var VER = 'V03', LV = window.Levels, S = window.Save, A = window.SMAudio, app = $('#app'), main = $('#main'), ov = $('#ov'), page = '', busy = false, C = S.c, tag = function (t) { return Game.tag(t); };
   function $(q, e) { return (e || document).querySelector(q); }
   function M(n) { return (n < 0 ? '-$' : '$') + Math.abs(Math.round(n)).toString().replace(/\B(?=(\d{3})+$)/g, ','); }
   function starRow(n, big) { var h = '<i class="st' + (big ? ' big' : '') + '">'; for (var i = 0; i < 3; i++) h += '<b class="' + (i < n ? 'on' : '') + '" style="--i:' + i + '"></b>'; return h + '</i>'; }
